@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type":"cover","counter":"1/5","headline":"Warum Vorsätze\nim Januar\n{scheitern}","subline":"4 Punkte, die du jetzt schon ändern kannst.","photo":"../../assets/fotos/DSC06621.jpeg","focus":"center"},
+    {"type":"point","counter":"PUNKT 01 / 04","headline":"Ein Ziel ist\nkein {Plan}","photo":"../../assets/fotos/DSC06682.jpeg","focus":"center","body":"\"10 kg weniger\" sagt nicht, was du dienstags um 18 Uhr tust. Leg fest: welcher Tag, welche Uhrzeit, 30 Minuten. Trag es ein wie einen Kundentermin."},
+    {"type":"point","counter":"PUNKT 02 / 04","headline":"Fünf Trainings\nsind {Fantasie}","photo":"../../assets/fotos/IMG_8261.jpeg","focus":"center","body":"Der Plan muss den schlimmsten Januar-Dienstag überleben, nicht den besten. 2x 30 Minuten pro Woche, die wirklich stattfinden, schlagen fünf, die nach drei Wochen enden."},
+    {"type":"point","counter":"PUNKT 03 / 04","headline":"Fang {vor}\ndem 1. Januar an","photo":"../../assets/fotos/IMG_9827.jpeg","focus":"center","body":"Wer auf den 1. Januar wartet, startet mit allem gleichzeitig. Starte im Dezember mit der kleinsten Version: ein Termin pro Woche, 30 Minuten. So ist der Januar nur noch eine Steigerung."},
+    {"type":"point","counter":"PUNKT 04 / 04","headline":"Miss das\n{Verhalten}","photo":"../../assets/fotos/IMG_8259.jpeg","focus":"center","body":"Die Waage entscheidet nicht, ob du dranbleibst. Ein Haken pro geschaffter Einheit schon. Wer die ersten sechs Wochen nur das Verhalten zählt, bekommt das Ergebnis später mit."}
+  ]
+}

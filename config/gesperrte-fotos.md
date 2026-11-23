@@ -17,6 +17,7 @@ dauerhaft gesperrt — ohne Ausnahme, in keinem Post, für keinen Slide.**
 | `IMG_7777.jpeg` | Aufzug-Selfie, Werbeschild „SEXY." oben links im Bild — als Slide-Hintergrund unbrauchbar | 2026-09-14 |
 | `stock/frei-handy-01.jpeg` | Veraltetes iPhone-Modell im Bild — jeder erkennt sofort, dass es kein echtes Foto von Aaron ist. Dazu schwaches Motiv. Aaron: „Bitte nie wieder dieses Foto.“ | 2026-11-02 |
 | `CE270836-924E-42ED-9452-82EF65F37946_1_105_c.jpeg` | Aaron kniend mit Tablet im Gym. Aaron: „Da seh ich zu jung aus.“ | 2026-11-04 |
+| `76CF5AF0-0CCD-4CA2-8C8B-E290793C91AF_1_102_o.jpeg` | Whirlpool, oberkörperfrei — Regel "kein nackter Oberkörper" (war in W35 einmal im Einsatz, nicht mehr verwenden) | 2026-11-23 |
 
 ## Nicht in den Pool aufgenommen
 

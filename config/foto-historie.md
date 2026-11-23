@@ -226,3 +226,19 @@ Pool war leer; nur W35-Bilder (älter als 8 Wochen) waren frei.
 | 2026-W50 | stock/neu-grilled-chicken-02.jpeg | P1 Regel 02 |
 | 2026-W50 | stock/neu-tuna-salad-03.jpeg | P1 Regel 03 |
 | 2026-W50 | stock/frei-lentils-bowl-01.jpeg | P1 Regel 04 |
+
+
+## 2026-W51 (nachgetragen am 23.11.2026)
+
+| Woche | Datei | Slide |
+|---|---|---|
+| 2026-W51 | DSC06621.jpeg | P1 Cover |
+| 2026-W51 | DSC06682.jpeg | P1 Punkt 01 |
+| 2026-W51 | IMG_8261.jpeg | P1 Punkt 02 |
+| 2026-W51 | IMG_9827.jpeg | P1 Punkt 03 |
+| 2026-W51 | IMG_8259.jpeg | P1 Punkt 04 |
+| 2026-W51 | IMG_9803.jpeg | P2 Cover |
+| 2026-W51 | stock/frei-restaurant-05.jpeg | P2 Punkt 01 |
+| 2026-W51 | stock/frei-kuchen-01.jpeg | P2 Punkt 02 |
+| 2026-W51 | IMG_0014.JPG | P2 Punkt 03 |
+| 2026-W51 | DSC06671.jpeg | P2 Punkt 04 |

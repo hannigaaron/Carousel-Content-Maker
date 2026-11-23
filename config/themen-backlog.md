@@ -36,7 +36,7 @@ oben steht, wird zuerst genommen.
 
 **Anlassbezogen**
 - [x] Dezember: die Feiertage überstehen, ohne im Januar neu anzufangen
-- [ ] Januar: warum Vorsätze scheitern und was stattdessen funktioniert
+- [x] Januar: warum Vorsätze scheitern und was stattdessen funktioniert
 
 ## Bereits gepostet
 
@@ -70,3 +70,5 @@ oben steht, wird zuerst genommen.
 | 2026-W49 | Dunkle Monate, volle Wochen: So bleibst du dran | posts/2026-W49/post-1.md |
 | 2026-W49 | Du musst nicht mehr wissen | posts/2026-W49/post-2.md |
 | 2026-W50 | Protein first, ohne Rechnen | posts/2026-W50/post-1.md |
+| 2026-W51 | Warum Vorsätze im Januar scheitern | posts/2026-W51/post-1.md |
+| 2026-W51 | Warum die Waage nach dem Wochenende mehr zeigt | posts/2026-W51/post-2.md |
