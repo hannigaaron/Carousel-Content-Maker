@@ -237,8 +237,7 @@ Pool war leer; nur W35-Bilder (älter als 8 Wochen) waren frei.
 | 2026-W51 | IMG_8261.jpeg | P1 Punkt 02 |
 | 2026-W51 | IMG_9827.jpeg | P1 Punkt 03 |
 | 2026-W51 | IMG_8259.jpeg | P1 Punkt 04 |
-| 2026-W51 | IMG_9803.jpeg | P2 Cover |
-| 2026-W51 | stock/frei-restaurant-05.jpeg | P2 Punkt 01 |
-| 2026-W51 | stock/frei-kuchen-01.jpeg | P2 Punkt 02 |
-| 2026-W51 | IMG_0014.JPG | P2 Punkt 03 |
-| 2026-W51 | DSC06671.jpeg | P2 Punkt 04 |
+| 2026-W51 | stock/frei-waage-kuechenwaage.jpeg | P2 Cover (neu 23.11.) |
+| 2026-W51 | stock/frei-salzbrezel.jpeg | P2 Punkt 01 (neu 23.11.) |
+| 2026-W51 | stock/frei-pasta-penne.jpeg | P2 Punkt 02 (neu 23.11.) |
+| 2026-W51 | stock/frei-pommes.jpeg | P2 Punkt 03 (neu 23.11.) |

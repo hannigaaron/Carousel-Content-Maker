@@ -1,9 +1,8 @@
 {
   "slides": [
-    {"type":"cover","counter":"1/5","headline":"Die Waage zeigt\nmehr? Meist ist\nes {Wasser}","subline":"4 Gründe, warum der Montag lügt.","photo":"../../assets/fotos/IMG_9803.jpeg","focus":"center"},
-    {"type":"point","counter":"PUNKT 01 / 04","headline":"Ein Kilo Fett ist\nkein {Wochenende}","photo":"../../assets/fotos/stock/frei-restaurant-05.jpeg","focus":"center","body":"Ein Kilo Körperfett entspricht rund 7.000 kcal. Das schaffst du mit zwei Restaurantabenden nicht. Das Plus am Montag kommt aus anderer Quelle."},
-    {"type":"point","counter":"PUNKT 02 / 04","headline":"Salz und Carbs\nbinden {Wasser}","photo":"../../assets/fotos/stock/frei-kuchen-01.jpeg","focus":"center","body":"Mehr Salz und mehr Kohlenhydrate = dein Körper speichert mehr Wasser. 1-2 kg Schwankung innerhalb von ein, zwei Tagen sind normal. Das ist kein Fett und geht von selbst wieder."},
-    {"type":"point","counter":"PUNKT 03 / 04","headline":"Gleiche\n{Bedingungen}","photo":"../../assets/fotos/IMG_0014.JPG","focus":"center","body":"Gleiche Waage, gleiche Uhrzeit, morgens nach dem Toilettengang, bevor du isst. Alles andere vergleicht Äpfel mit Birnen. Dauert 30 Sekunden."},
-    {"type":"point","counter":"PUNKT 04 / 04","headline":"Wochenschnitt statt\n{Tageswert}","photo":"../../assets/fotos/DSC06671.jpeg","focus":"center","body":"Wiege dich täglich, aber schau nur auf den Schnitt der Woche und den Verlauf über zwei bis drei Wochen. Ein einzelner Tag entscheidet nichts."}
+    {"type":"cover","counter":"1/4","headline":"Die Waage zeigt\nmontags {mehr}?","subline":"Keine Panik. Meistens ist das kein Fett.","photo":"../../assets/fotos/stock/frei-waage-kuechenwaage.jpeg","focus":"30% 40%"},
+    {"type":"point","counter":"PUNKT 01 / 03","headline":"Salz hält {Wasser}\nim Körper","photo":"../../assets/fotos/stock/frei-salzbrezel.jpeg","focus":"center","body":"Ein salziges Essen am Wochenende, und am nächsten Morgen stehen 1-2 kg mehr auf der Waage. Dein Körper hat dann einfach mehr Wasser gespeichert. Mit Fett hat das nichts zu tun."},
+    {"type":"point","counter":"PUNKT 02 / 03","headline":"Auch Pasta und Brot\nbinden {Wasser}","photo":"../../assets/fotos/stock/frei-pasta-penne.jpeg","focus":"center","body":"Kohlenhydrate speichert dein Körper zusammen mit Wasser. Nach einem Pasta-Abend zeigt die Waage deshalb oft mehr, obwohl du kein Gramm Fett zugelegt hast."},
+    {"type":"point","counter":"PUNKT 03 / 03","headline":"Zwei Tage sind\nkein {Rückschritt}","photo":"../../assets/fotos/stock/frei-pommes.jpeg","focus":"center","body":"Für ein Kilo Körperfett brauchst du rund 7.000 kcal mehr, als du verbrauchst. Das schaffst du nicht an einem Wochenende. Lass dich von einer Zahl am Montag nicht aus der Bahn werfen."}
   ]
 }

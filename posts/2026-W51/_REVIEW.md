@@ -1,23 +1,24 @@
-# Review — Woche 2026-W51
+# Review — Woche 2026-W51 (überarbeitet 23.11.)
 
-Zwei Posts statt drei: Nach HEIC-Wandlung, Filter ab 700 px, ohne gesperrte Fotos und ohne Bilder der letzten 8 Wochen blieben nur etwa 20 brauchbare eigene Motive, mit sinnvoller Passung reichten sie für zwei Posts. Die Posts sind vollständig bebildert, kein grauer Platzhalter.
+Zwei Posts statt drei: Der eigene Pool ist nach HEIC-Wandlung, Größenfilter, Sperrliste und 8-Wochen-Regel für weitere vollständig bebilderte Posts zu dünn.
+
+## Überarbeitung nach Aarons Feedback
+- Texte in beiden Posts natürlicher und weniger slogan-haft geschrieben.
+- Post 2 ohne die Slides "Gleiche Bedingungen" und "Wochenschnitt": Wie man richtig wiegt und auswertet, bleibt dem Coaching vorbehalten.
+- Post 2 neu bebildert: Salz = Salzbrezel, Kohlenhydrate = Pasta, dazu Küchenwaage und Pommes. Quelle: WordPress Photo Directory (CC0).
 
 ## Themen
-
-| Post | Thema | Warum |
-|---|---|---|
-| 1 | Warum Vorsätze im Januar scheitern | Offenes Backlog-Thema, trifft "drei Wochen, dann kommt Stress dazwischen", jetzt ist der Moment, den Dezember als Start zu nutzen |
-| 2 | Warum die Waage nach dem Wochenende mehr zeigt | Neu, trifft "Ich trainiere ja, warum passiert nichts?", nimmt den typischen Aufgeber-Auslöser raus |
+| Post | Thema |
+|---|---|
+| 1 | Warum Vorsätze im Januar scheitern |
+| 2 | Warum die Waage nach dem Wochenende mehr zeigt |
 
 ## Was du prüfen musst
-- P2 Slide 2 und 3 sind Stock (CC0, Wikimedia, ohne Personen): Restaurant-Tisch, Kuchenstück. Im Pool gibt es kein eigenes Auswärtsessen-Foto.
-- P2 Slide 2: "rund 7.000 kcal pro Kilo Körperfett" ist die gängige Faustzahl, bitte gegenlesen.
-- P2 Slide 4: Frühstückstisch passt nur indirekt zu "morgens wiegen, bevor du isst".
-- P1 Slide 4: sonnige Dachterrasse mit Matten bei einem Dezember-Thema.
-
-## Fotos
-DSC06621, DSC06682, IMG_8261, IMG_9827, IMG_8259, IMG_9803, stock/frei-restaurant-05, stock/frei-kuchen-01, IMG_0014, DSC06671
+- P2: alle 4 Fotos sind Stock (CC0), keine Personen.
+- P2 Slide 4: "rund 7.000 kcal pro Kilo Körperfett" gegenlesen.
+- P1 Slide 4: sonnige Dachterrasse bei Dezember-Thema.
 
 ## Ehrlich
-- Das Whirlpool-Foto (76CF5AF0…, oberkörperfrei) stand nicht auf der Sperrliste und wurde jetzt dort eingetragen.
-- Drive-Ordner konnte nicht abgeglichen werden (kein Drive-Zugang im Lauf). Pool nach W51 praktisch leer an neuen Personenfotos: Aaron muss neue Bilder liefern, vor allem Alltag und Essen.
+- Wikimedia hat die Downloads gedrosselt (HTTP 429), deshalb kamen die neuen Fotos aus dem WordPress Photo Directory.
+- Drive-Ordner nicht abgeglichen (kein Zugang im Lauf). Neue Alltags- und Essensfotos fehlen im Pool.
+- Das oberkörperfreie Whirlpool-Foto (76CF5AF0…) steht jetzt auf der Sperrliste.
