@@ -1,0 +1,7 @@
+{
+  "slides": [
+    {"type":"cover","counter":"1/3","headline":"Warte nicht\nauf den {Montag}","subline":"So machst du nach einem schiefen Wochenende ohne Reset weiter.","photo":"../../assets/fotos/IMG_0004.jpeg","focus":"top"},
+    {"type":"point","counter":"PUNKT 01 / 02","headline":"Das Wochenende war\nnicht das {Problem}","photo":"../../assets/fotos/stock/frei-restaurant-05.jpeg","focus":"center","body":"Ein Abend im Restaurant, ein langer Brunch: das ist ein Ausschlag, kein Absturz. Zum Problem wird es erst, wenn aus zwei Tagen eine Woche wird, weil im Kopf \"jetzt ist eh egal\" sitzt."},
+    {"type":"point","counter":"PUNKT 02 / 02","headline":"Die {nächste} Mahlzeit\nist dein Neustart","photo":"../../assets/fotos/stock/frei-fruehstueck-04.jpeg","focus":"center","body":"Nicht Montag, nicht der Erste im Monat. Die nächste Mahlzeit. Normal essen, die 30 Minuten Training wie geplant machen. Kein Aufholprogramm, kein Fasten zur Strafe."}
+  ]
+}

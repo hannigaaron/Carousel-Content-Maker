@@ -1,0 +1,8 @@
+{
+  "slides": [
+    {"type":"cover","counter":"1/4","headline":"Heißhunger am Abend\nbeginnt am {Nachmittag}","subline":"Drei Snack-Regeln für Tage, an denen keine Zeit bleibt.","photo":"../../assets/fotos/protein-overnight-oats.png","focus":"center"},
+    {"type":"point","counter":"PUNKT 01 / 03","headline":"Was sichtbar ist,\nwird {gegessen}","photo":"../../assets/fotos/stock/frei-apples-basket-01.jpeg","focus":"center","body":"Unter Stress entscheidest du nicht, du greifst. Leg Obst auf den Tisch oder den Schreibtisch, nicht ins Gemüsefach. Aufwand: ein Griff beim Einkauf."},
+    {"type":"point","counter":"PUNKT 02 / 03","headline":"Plane einen {Eiweiß}-Snack ein","photo":"../../assets/fotos/stock/frei-skyr-02.jpeg","focus":"center","body":"Skyr oder Quark mit Beeren ist in zwei Minuten fertig und hält länger satt als ein Riegel. Eiweiß sättigt, Zucker allein nicht."},
+    {"type":"point","counter":"PUNKT 03 / 03","headline":"Süßes {einplanen},\nnicht verbieten","photo":"../../assets/fotos/stock/frei-kuchen-01.jpeg","focus":"center","body":"Wer sich Süßes komplett verbietet, bricht abends meist trotzdem ein. Ein Stück bewusst nach dem Mittagessen, ohne schlechtes Gewissen. Regeln halten länger als Verbote."}
+  ]
+}

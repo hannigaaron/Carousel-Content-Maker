@@ -241,3 +241,16 @@ Pool war leer; nur W35-Bilder (älter als 8 Wochen) waren frei.
 | 2026-W51 | stock/frei-salzbrezel.jpeg | P2 Punkt 01 (neu 23.11.) |
 | 2026-W51 | stock/frei-pasta-penne.jpeg | P2 Punkt 02 (neu 23.11.) |
 | 2026-W51 | stock/frei-pommes.jpeg | P2 Punkt 03 (neu 23.11.) |
+
+
+## 2026-W52 (nachgetragen am 30.11.2026)
+
+| Woche | Datei | Slide |
+|---|---|---|
+| 2026-W52 | protein-overnight-oats.png | P1 Cover |
+| 2026-W52 | stock/frei-apples-basket-01.jpeg | P1 Punkt 01 |
+| 2026-W52 | stock/frei-skyr-02.jpeg | P1 Punkt 02 |
+| 2026-W52 | stock/frei-kuchen-01.jpeg | P1 Punkt 03 |
+| 2026-W52 | IMG_0004.jpeg | P2 Cover |
+| 2026-W52 | stock/frei-restaurant-05.jpeg | P2 Punkt 01 |
+| 2026-W52 | stock/frei-fruehstueck-04.jpeg | P2 Punkt 02 |
