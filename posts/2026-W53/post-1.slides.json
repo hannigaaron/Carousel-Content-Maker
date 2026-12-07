@@ -1,0 +1,8 @@
+{
+  "slides": [
+    {"type":"cover","counter":"1/4","headline":"Zwischen den Jahren\nbraucht dein Training\n{Struktur}","subline":"Drei Regeln für die Tage ohne Alltag.","photo":"../../assets/fotos/IMG_9811.jpeg","focus":"center"},
+    {"type":"point","counter":"PUNKT 01 / 03","headline":"Lege die {Uhrzeit} fest","photo":"../../assets/fotos/IMG_8260.jpeg","focus":"center","body":"Ohne Alltag fehlt der Anker. Entscheide am Vorabend, wann deine 30 Minuten stattfinden, und trag sie ein wie einen Termin. Gleiche Uhrzeit, jeder Trainingstag."},
+    {"type":"point","counter":"PUNKT 02 / 03","headline":"Ein Spaziergang hält den {Rhythmus}","photo":"../../assets/fotos/IMG_0059.jpeg","focus":"center","body":"An Tagen ohne Einheit: nach dem Essen 30 Minuten gehen. Das ersetzt kein Training, aber du bleibst in Bewegung und der Einstieg im Januar fällt leichter."},
+    {"type":"point","counter":"PUNKT 03 / 03","headline":"Hauptmahlzeiten bleiben {normal}","photo":"../../assets/fotos/IMG_7837.jpeg","focus":"center","body":"Plätzchen gehören dazu. Aber Frühstück und Mittag laufen wie im Alltag: Protein zuerst, dann der Rest. So wird aus drei Festtagen kein verlorener Dezember."}
+  ]
+}

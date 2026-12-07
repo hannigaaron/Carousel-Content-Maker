@@ -74,3 +74,5 @@ oben steht, wird zuerst genommen.
 | 2026-W51 | Warum die Waage nach dem Wochenende mehr zeigt | posts/2026-W51/post-2.md |
 | 2026-W52 | Heißhunger am Abend beginnt am Nachmittag | posts/2026-W52/post-1.md |
 | 2026-W52 | Warte nicht auf den Montag | posts/2026-W52/post-2.md |
+| 2026-W53 | Zwischen den Jahren braucht dein Training Struktur | posts/2026-W53/post-1.md |
+| 2026-W53 | Feiertage unterwegs: Das gehört ins Gepäck | posts/2026-W53/post-2.md |

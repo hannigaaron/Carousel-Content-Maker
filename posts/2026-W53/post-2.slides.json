@@ -1,0 +1,8 @@
+{
+  "slides": [
+    {"type":"cover","counter":"1/4","headline":"Feiertage unterwegs?\nDas {gehört} ins Gepäck","subline":"Drei Dinge, damit du bei der Rückkehr nicht bei null stehst.","photo":"../../assets/fotos/IMG_0072.jpeg","focus":"center"},
+    {"type":"point","counter":"PUNKT 01 / 03","headline":"Protein für die {Fahrt}","photo":"../../assets/fotos/IMG_8236.jpeg","focus":"center","body":"Autobahn oder Bahnhof: Wer nichts dabei hat, nimmt, was da ist. Ein Shaker mit einer Portion Pulver wiegt fast nichts. Aufwand: einmal einpacken."},
+    {"type":"point","counter":"PUNKT 02 / 03","headline":"30 Minuten klappen {überall}","photo":"../../assets/fotos/IMG_9816.jpeg","focus":"center","body":"Gästezimmer, Hotel, Wohnzimmer: Zwei Quadratmeter Boden reichen für Kniebeugen, Liegestütze und Planks. Kein Gerät nötig. Leg die Einheit vor das Frühstück."},
+    {"type":"point","counter":"PUNKT 03 / 03","headline":"Am Tisch zuerst {Protein}","photo":"../../assets/fotos/IMG_9805.jpeg","focus":"center","body":"Beim Festessen zuerst Fleisch, Fisch oder Ei, dann die Beilagen. Du wirst früher satt und musst nichts verbieten. Eine Regel statt Verzicht."}
+  ]
+}

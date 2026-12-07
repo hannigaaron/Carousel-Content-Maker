@@ -254,3 +254,17 @@ Pool war leer; nur W35-Bilder (älter als 8 Wochen) waren frei.
 | 2026-W52 | IMG_0004.jpeg | P2 Cover |
 | 2026-W52 | stock/frei-restaurant-05.jpeg | P2 Punkt 01 |
 | 2026-W52 | stock/frei-fruehstueck-04.jpeg | P2 Punkt 02 |
+
+
+## 2026-W53 (nachgetragen am 07.12.2026)
+
+| Woche | Datei | Slide |
+|---|---|---|
+| 2026-W53 | IMG_9811.jpeg | P1 Cover |
+| 2026-W53 | IMG_8260.jpeg | P1 Punkt 01 |
+| 2026-W53 | IMG_0059.jpeg | P1 Punkt 02 |
+| 2026-W53 | IMG_7837.jpeg | P1 Punkt 03 |
+| 2026-W53 | IMG_0072.jpeg | P2 Cover |
+| 2026-W53 | IMG_8236.jpeg | P2 Punkt 01 |
+| 2026-W53 | IMG_9816.jpeg | P2 Punkt 02 |
+| 2026-W53 | IMG_9805.jpeg | P2 Punkt 03 |
