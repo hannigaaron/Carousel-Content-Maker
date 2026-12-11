@@ -13,6 +13,7 @@ einem abgedunkelten Foto. Vorbild war ein Referenz-Post, den Aaron geschickt hat
 | `80-20-balance/` | 80 % unterwegs & arbeiten, 20 % chillen (Urlaub/Alltag) |
 | `80-20-essen/` | 80 % gesund essen, 20 % Genuss |
 | `es-ist-cringe/` | Storytelling „Es ist cringe, bis…“, weiße Konturschrift |
+| `waehle-dein-hart/` | Doppelbild „hart / härter“, helle Serifenschrift |
 
 Neu bauen (aus dem Repo-Wurzelverzeichnis):
 
