@@ -5,9 +5,8 @@ in heller Serifenschrift mittig darüber.
 Aufruf aus dem Repo-Wurzelverzeichnis:
     python3 posts/spezial/waehle-dein-hart/bau.py
 
-Die unteren Haelften brauchen drei Motive in quellen/: kruecken.jpg,
-rollstuhl.jpg und op-tisch.jpg. Solange eine fehlt, rendert die Haelfte
-als brauner Platzhalter.
+Die unteren Haelften der Slides 1 bis 3 liegen in quellen/ (von Aaron
+geschickt). Fehlt eine davon, rendert die Haelfte als brauner Platzhalter.
 """
 import os
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
@@ -70,32 +69,33 @@ def zeilen_setzen(blatt, zeilen, mitte_y, groesse=78, zeilenabstand=1.22):
 
 
 def paar(oben, unten, ziel, text_oben, text_unten, mitte_oben=(0.5, 0.5),
-         mitte_unten=(0.5, 0.5), gr_oben=82, gr_unten=82, sw=False,
-         y_oben=0.55, y_unten=0.48):
+         mitte_unten=(0.5, 0.5), gr_oben=82, gr_unten=82,
+         sw_oben=False, sw_unten=False, y_oben=0.55, y_unten=0.48):
     blatt = Image.new("RGB", (W, H))
-    blatt.paste(fuellen(oben, (W, HALB), mitte_oben, sw), (0, 0))
-    blatt.paste(fuellen(unten, (W, H - HALB), mitte_unten, sw), (0, HALB))
+    blatt.paste(fuellen(oben, (W, HALB), mitte_oben, sw_oben), (0, 0))
+    blatt.paste(fuellen(unten, (W, H - HALB), mitte_unten, sw_unten), (0, HALB))
     zeilen_setzen(blatt, text_oben, HALB * y_oben, gr_oben)
     zeilen_setzen(blatt, text_unten, HALB + (H - HALB) * y_unten, gr_unten)
     blatt.save(ziel, quality=95, subsampling=0)
     print("  ", os.path.basename(ziel))
 
 
-paar("70BA48D8-41D1-4457-86C2-761A13DD9924_1_105_c.jpeg", "kruecken.jpg",
+paar("70BA48D8-41D1-4457-86C2-761A13DD9924_1_105_c.jpeg", "liegen.jpg",
      os.path.join(OUT, "01.jpg"), ["hart"], ["härter"],
-     mitte_oben=(0.5, 0.25))
+     mitte_oben=(0.5, 0.25), mitte_unten=(0.5, 0.5))
 
-paar("C604F6F2-1B4E-460C-A0EB-65A4FCE22D1E_1_105_c.jpeg", "rollstuhl.jpg",
+paar("C604F6F2-1B4E-460C-A0EB-65A4FCE22D1E_1_105_c.jpeg", "kruecken.jpg",
      os.path.join(OUT, "02.jpg"), ["hart"], ["härter"],
-     mitte_oben=(0.5, 0.25))
+     mitte_oben=(0.5, 0.25), mitte_unten=(0.5, 0.45))
 
 paar("EC5861F7-377D-496B-A3C8-E717D5A5FB4A_1_105_c.jpeg", "op-tisch.jpg",
      os.path.join(OUT, "03.jpg"), ["hart"], ["härter"],
-     mitte_oben=(0.5, 0.25))
+     mitte_oben=(0.5, 0.25), mitte_unten=(0.5, 0.55))
 
 paar("gym-spiegelselfie-hantelscheiben.jpeg", "DSC06621.jpeg",
      os.path.join(OUT, "04.jpg"),
      ["Wähle dein „hart“", "Wähle deine Gesundheit"],
      ["bevor du irgendwann", "dazu gezwungen wirst"],
      mitte_oben=(0.5, 0.25), mitte_unten=(0.5, 0.35),
-     gr_oben=62, gr_unten=62, sw=True, y_oben=0.68, y_unten=0.26)
+     gr_oben=62, gr_unten=62, sw_oben=False, sw_unten=True,
+     y_oben=0.68, y_unten=0.26)

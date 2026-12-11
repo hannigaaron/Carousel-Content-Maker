@@ -11,13 +11,16 @@ Format: 1080 × 1350, zwei Hälften zu je 675 px.
 
 | # | oben | unten |
 |---|---|---|
-| 1 | „hart" — Aaron auf dem Air Bike | „härter" — **Krücken (fehlt noch)** |
-| 2 | „hart" — Aaron auf dem Laufband | „härter" — **Rollstuhl (fehlt noch)** |
-| 3 | „hart" — Aaron über der Langhantel | „härter" — **OP-Tisch (fehlt noch)** |
-| 4 | „Wähle dein „hart" / Wähle deine Gesundheit" — Spiegelselfie im Gym, s/w | „bevor du irgendwann dazu gezwungen wirst" — vor dem Schloss, s/w |
+| 1 | „hart" — Aaron auf dem Air Bike | „härter" — Mann liegt erschöpft auf dem Bett |
+| 2 | „hart" — Aaron auf dem Laufband | „härter" — Mann an Unterarmgehstützen |
+| 3 | „hart" — Aaron über der Langhantel | „härter" — OP-Tisch im OP-Saal |
+| 4 | „Wähle dein „hart" / Wähle deine Gesundheit" — Spiegelselfie im Gym, **farbig** | „bevor du irgendwann dazu gezwungen wirst" — vor dem Schloss, **s/w** |
 
-Alle Fotos der oberen Hälften und beide Hälften von Slide 4 sind Aarons
-eigene. Slide 4 ist wie im Vorbild schwarzweiß.
+Die drei unteren Motive hat Aaron geschickt, alles andere sind seine eigenen
+Fotos. Die Reihenfolge steigert sich bewusst: liegen bleiben, Krücken, OP.
+
+Anders als im Vorbild ist auf Slide 4 nur die **untere** Hälfte schwarzweiß,
+die obere bleibt farbig.
 
 Die Zuschnitte sitzen so, dass Aarons Gesicht auf keinem Slide hinter dem
 Text liegt. Der Text hat statt einer Kontur einen weichen Schatten, damit er
@@ -25,9 +28,9 @@ auf den helleren Stellen lesbar bleibt.
 
 ## Offene Punkte
 
-- **Slides 1 bis 3 sind noch nicht fertig.** Die unteren Hälften rendern als
-  braune Fläche, weil die drei Motive fehlen. Was gebraucht wird und warum
-  sie nicht aus dem Referenz-Post kommen: `quellen/BENOETIGT.md`.
+- Die Lizenz der drei geschickten Motive ist nicht geprüft — sie kommen von
+  Aaron, siehe `quellen/HERKUNFT.md`. `kruecken.jpg` ist mit 635 px Breite
+  klein und wird um rund 70 % hochskaliert.
 - Die oberen Hälften sind Hochformat-Fotos, die auf einen 1080 × 675-Streifen
   beschnitten und dabei um rund die Hälfte hochskaliert werden. Sie wirken
   deshalb etwas weicher als die Wochen-Slides. Mit Querformat-Aufnahmen aus

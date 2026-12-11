@@ -1,0 +1,10 @@
+- Die Lizenz der drei geschickten Motive ist nicht geprüft — sie kommen von
+  Aaron, siehe `quellen/HERKUNFT.md`. `kruecken.jpg` ist mit 635 px Breite
+  klein und wird um rund 70 % hochskaliert.
+- Die oberen Hälften sind Hochformat-Fotos, die auf einen 1080 × 675-Streifen
+  beschnitten und dabei um rund die Hälfte hochskaliert werden. Sie wirken
+  deshalb etwas weicher als die Wochen-Slides. Mit Querformat-Aufnahmen aus
+  dem Gym wäre das besser.
+- Inhaltlich ist der Post härter als Aarons sonstiger Ton: er stellt Training
+  gegen Krücken, Rollstuhl und OP. Das ist die Aussage des Vorbilds und seine
+  Entscheidung.
