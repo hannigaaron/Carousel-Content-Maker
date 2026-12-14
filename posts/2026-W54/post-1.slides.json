@@ -1,0 +1,36 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "counter": "1/4",
+   "headline": "Was du nicht\naufschreibst, steigerst\ndu {nicht}",
+   "photo": "../../assets/fotos/AFDE5A60-3B78-4458-8004-9EA875F3ABF1_1_105_c.jpeg",
+   "focus": "center",
+   "subline": "Drei Regeln fürs Trainingslog."
+  },
+  {
+   "type": "point",
+   "counter": "PUNKT 01 / 03",
+   "headline": "Schreib {Gewicht} und Wiederholungen auf",
+   "photo": "../../assets/fotos/72A71EF2-38DE-4DEE-A501-DD3F4DD0E980_1_105_c.jpeg",
+   "focus": "center",
+   "body": "Pro Übung eine Zeile: Gewicht, Wiederholungen, fertig. Das kostet wenige Sekunden pro Übung. Beim nächsten Mal weißt du, wo du anfängst, statt zu raten."
+  },
+  {
+   "type": "point",
+   "counter": "PUNKT 02 / 03",
+   "headline": "Steigere nur eine {Sache}",
+   "photo": "../../assets/fotos/BDBFE79F-3BB7-49F7-A73A-54E69D5DA1D5.jpeg",
+   "focus": "center",
+   "body": "Mehr Gewicht oder mehr Wiederholungen, nicht beides gleichzeitig. Eine Wiederholung mehr als beim letzten Mal ist Fortschritt. Du musst nicht jede Woche alles schlagen."
+  },
+  {
+   "type": "point",
+   "counter": "PUNKT 03 / 03",
+   "headline": "Die Einheit zählt, nicht die {Bestleistung}",
+   "photo": "../../assets/fotos/671CCEAB-51F2-49C6-B945-FD7CB465F033_1_105_c.jpeg",
+   "focus": "center",
+   "body": "An stressigen Tagen reicht es, das Gewicht vom letzten Mal zu halten. 30 Minuten, saubere Ausführung, Eintrag ins Log. Wer dranbleibt, hat in drei Monaten schwarz auf weiß, dass es vorangeht."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "counter": "1/4",
+   "headline": "Plätzchen im Büro?\nDrei Regeln statt\n{Verzicht}",
+   "photo": "../../assets/fotos/IMG_0014.JPG",
+   "focus": "center",
+   "subline": "Für Weihnachtsfeier und Teamlunch."
+  },
+  {
+   "type": "point",
+   "counter": "REGEL 01 / 03",
+   "headline": "Erst {Protein}, dann Buffet",
+   "photo": "../../assets/fotos/stock/frei-teller-salat.jpeg",
+   "focus": "center",
+   "body": "Iss vor der Feier eine normale Mahlzeit mit Protein, statt hungrig hinzugehen. Wer mit Hunger ans Buffet kommt, entscheidet nach Hunger, nicht nach Plan. Das kostet dich keine Extra-Zeit."
+  },
+  {
+   "type": "point",
+   "counter": "REGEL 02 / 03",
+   "headline": "Ein {Stück}, dann entscheiden",
+   "photo": "../../assets/fotos/stock/frei-heisshunger-kuchen.jpeg",
+   "focus": "center",
+   "body": "Nimm das Stück Kuchen oder die Plätzchen, die du wirklich willst, und iss sie in Ruhe. Verbote machen es nur größer. Eine Portion ist kein Rückschlag."
+  },
+  {
+   "type": "point",
+   "counter": "REGEL 03 / 03",
+   "headline": "Der Tag danach ist ein {normaler} Tag",
+   "photo": "../../assets/fotos/IMG_8323.jpeg",
+   "focus": "center",
+   "body": "Kein Fasten, kein Extra-Cardio zur Strafe. Normales Frühstück mit Protein, die Einheit wie geplant, 30 Minuten. Eine Feier ändert nichts, wenn der nächste Tag normal läuft."
+  }
+ ]
+}

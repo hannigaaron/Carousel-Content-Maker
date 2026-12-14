@@ -76,3 +76,6 @@ oben steht, wird zuerst genommen.
 | 2026-W52 | Warte nicht auf den Montag | posts/2026-W52/post-2.md |
 | 2026-W53 | Zwischen den Jahren braucht dein Training Struktur | posts/2026-W53/post-1.md |
 | 2026-W53 | Feiertage unterwegs: Das gehört ins Gepäck | posts/2026-W53/post-2.md |
+| 2026-W54 | Was du nicht aufschreibst, steigerst du nicht | posts/2026-W54/post-1.md |
+| 2026-W54 | Plätzchen im Büro? Drei Regeln statt Verzicht | posts/2026-W54/post-2.md |
+| 2026-W54 | Bevor du Ziele setzt: schau zurück | posts/2026-W54/post-3.md |

@@ -268,3 +268,21 @@ Pool war leer; nur W35-Bilder (älter als 8 Wochen) waren frei.
 | 2026-W53 | IMG_8236.jpeg | P2 Punkt 01 |
 | 2026-W53 | IMG_9816.jpeg | P2 Punkt 02 |
 | 2026-W53 | IMG_9805.jpeg | P2 Punkt 03 |
+
+
+## 2026-W54 (nachgetragen am 14.12.2026)
+
+| Woche | Datei | Slide |
+|---|---|---|
+| 2026-W54 | AFDE5A60-3B78-4458-8004-9EA875F3ABF1_1_105_c.jpeg | P1 Cover |
+| 2026-W54 | 72A71EF2-38DE-4DEE-A501-DD3F4DD0E980_1_105_c.jpeg | P1 Punkt 01 |
+| 2026-W54 | BDBFE79F-3BB7-49F7-A73A-54E69D5DA1D5.jpeg | P1 Punkt 02 |
+| 2026-W54 | 671CCEAB-51F2-49C6-B945-FD7CB465F033_1_105_c.jpeg | P1 Punkt 03 |
+| 2026-W54 | IMG_0014.JPG | P2 Cover |
+| 2026-W54 | stock/frei-teller-salat.jpeg | P2 Regel 01 |
+| 2026-W54 | stock/frei-heisshunger-kuchen.jpeg | P2 Regel 02 |
+| 2026-W54 | IMG_8323.jpeg | P2 Regel 03 |
+| 2026-W54 | IMG_0003.jpeg | P3 Cover |
+| 2026-W54 | E84D9EF4-F086-4935-8370-418EBB301617_1_102_o.jpeg | P3 Frage 01 |
+| 2026-W54 | IMG_9803.jpeg | P3 Frage 02 |
+| 2026-W54 | alltag-arkaden.jpeg | P3 Frage 03 |

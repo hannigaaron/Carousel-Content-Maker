@@ -1,0 +1,36 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "counter": "1/4",
+   "headline": "Bevor du Ziele setzt:\nschau {zurück}",
+   "photo": "../../assets/fotos/IMG_0003.jpeg",
+   "focus": "center",
+   "subline": "Drei Fragen zum Jahresende."
+  },
+  {
+   "type": "point",
+   "counter": "FRAGE 01 / 03",
+   "headline": "Was hat {funktioniert}?",
+   "photo": "../../assets/fotos/E84D9EF4-F086-4935-8370-418EBB301617_1_102_o.jpeg",
+   "focus": "center",
+   "body": "Such die Wochen, in denen du dran warst. Welche Uhrzeit, welche Einheit, welche Mahlzeit gab es da? Das ist deine Vorlage fürs neue Jahr, kein neuer Plan."
+  },
+  {
+   "type": "point",
+   "counter": "FRAGE 02 / 03",
+   "headline": "Wo ist es {gekippt}?",
+   "photo": "../../assets/fotos/IMG_9803.jpeg",
+   "focus": "center",
+   "body": "Meist nicht im Gym, sondern abends auf der Couch oder in Stresswochen. Finde die eine Situation, die dich am häufigsten rausgebracht hat. Dort setzt du an."
+  },
+  {
+   "type": "point",
+   "counter": "FRAGE 03 / 03",
+   "headline": "Plane die {kleinste} Version",
+   "photo": "../../assets/fotos/alltag-arkaden.jpeg",
+   "focus": "center",
+   "body": "Was ist das Minimum, das auch in der härtesten Woche geht? Bei mir im Coaching: 2x 30 Minuten. Alles darüber ist Bonus. Wer das Minimum festlegt, hat im Februar noch einen Plan."
+  }
+ ]
+}
