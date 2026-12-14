@@ -106,8 +106,11 @@ def week_range(week):
     MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli",
            "August", "September", "Oktober", "November", "Dezember"]
     y, w = int(week[:4]), int(week[6:])
-    a = datetime.date.fromisocalendar(y, w, 1)
-    b = datetime.date.fromisocalendar(y, w, 7)
+    try:
+        a = datetime.date.fromisocalendar(y, w, 1)
+        b = datetime.date.fromisocalendar(y, w, 7)
+    except ValueError:      # Zählwoche ausserhalb des ISO-Kalenders (z. B. W54)
+        return f"Woche {w} / {y}"
     if a.month == b.month:
         return f"{a.day}.–{b.day}. {MON[b.month-1]} {y}"
     return f"{a.day}. {MON[a.month-1]} – {b.day}. {MON[b.month-1]} {y}"
